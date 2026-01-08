@@ -1,0 +1,19 @@
+div {
+  background-color: #f4f4f9;
+}
+.p1 {
+  text-align: center;
+}
+h2 {
+  text-align: center;
+  color: #1e90ff;
+}
+.p2 {
+  text-decoration: underline line-through;
+}
+.p3 {
+  font-weight: bold;
+}
+.p5 {
+  letter-spacing: 2px;
+}

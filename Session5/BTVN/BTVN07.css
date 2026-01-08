@@ -1,0 +1,20 @@
+.text1 {
+  color: rgb(16, 100, 226);
+  text-align: center;
+  background-color: #f4f4f9;
+}
+div {
+  text-align: center;
+}
+h2 {
+  color: #1e90ff;
+}
+.coSo1 {
+  color: red;
+}
+.coSo3 {
+  text-decoration: underline;
+}
+.coSo4 {
+  font-weight: bolder;
+}
